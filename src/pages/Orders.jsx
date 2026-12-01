@@ -7,7 +7,7 @@ function Orders() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('http://localhost:3000/orders')
+    fetch('https://styleaura-api.onrender.com/orders')
       .then(response => response.json())
       .then(data => {
         setOrders(data);
