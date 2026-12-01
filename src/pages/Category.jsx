@@ -11,7 +11,7 @@ function Category() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/products?category=${category}`)
+    fetch(`https://styleaura-api.onrender.com/products?category=${category}`)
       .then(response => response.json())
       .then(data => {
         setProducts(data);
