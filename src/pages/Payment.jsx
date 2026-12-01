@@ -1,14 +1,44 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { useDispatch } from 'react-redux';
+
+import { placeOrder } from '../redux/slices/orderSlice';
+import { removeFromCart } from '../redux/slices/cartSlice';
 
 function Payment() {
 
   const [method, setMethod] = useState('card');
+
   const navigate = useNavigate();
+  const location = useLocation();
+  const dispatch = useDispatch();
+
+  const orderDetails = location.state;
 
   const handlePayment = (e) => {
     e.preventDefault();
-    alert('payment successful!');
+
+    if (!orderDetails || !orderDetails.items) {
+      alert('Please go through checkout first!');
+      navigate('/checkout');
+      return;
+    }
+
+    const order = {
+      ...orderDetails,
+      id: Date.now(),
+      date: new Date().toLocaleDateString(),
+      payment: method === 'upi' ? 'UPI' : 'Card'
+    };
+
+    dispatch(placeOrder(order));
+
+    orderDetails.items.forEach((item) => {
+      dispatch(removeFromCart(item.id));
+    });
+
+    alert('Payment successful!');
+
     navigate('/orders');
   };
 
@@ -54,7 +84,7 @@ function Payment() {
                   <input
                     type="text"
                     className="form-control mb-3"
-                    placeholder="Enter name"
+                    placeholder="Enter cardholder name"
                     required
                   />
 
@@ -62,7 +92,7 @@ function Payment() {
                   <input
                     type="text"
                     className="form-control mb-3"
-                    placeholder="Demo card number"
+                    placeholder="Enter card number"
                     required
                   />
 
@@ -81,7 +111,7 @@ function Payment() {
                       <input
                         type="password"
                         className="form-control mb-3"
-                        placeholder="Demo only"
+                        placeholder="Enter CVV"
                         required
                       />
                     </div>
@@ -93,7 +123,7 @@ function Payment() {
                   <input
                     type="text"
                     className="form-control mb-3"
-                    placeholder="example@upi"
+                    placeholder="Enter UPI ID"
                     required
                   />
                 </>
