@@ -8,7 +8,7 @@ function Payment() {
 
   const handlePayment = (e) => {
     e.preventDefault();
-    alert('Demo payment successful!');
+    alert('payment successful!');
     navigate('/orders');
   };
 
