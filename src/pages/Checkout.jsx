@@ -62,7 +62,7 @@ function Checkout() {
 
     try {
 
-      const response = await fetch('http://localhost:3000/orders', {
+      const response = await https://styleaura-api.onrender.com/orders , {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
