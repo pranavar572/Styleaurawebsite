@@ -1,10 +1,27 @@
-import React from 'react';
-import { useSelector } from 'react-redux';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 function Orders() {
 
-  const { orders } = useSelector(state => state.orders);
+  const [orders, setOrders] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch('http://localhost:3000/orders')
+      .then(response => response.json())
+      .then(data => {
+        setOrders(data);
+        setLoading(false);
+      })
+      .catch(error => {
+        console.log(error);
+        setLoading(false);
+      });
+  }, []);
+
+  if (loading) {
+    return <h3 className="text-center py-5">Loading orders...</h3>;
+  }
 
   return (
     <div className="container py-5">

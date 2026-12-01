@@ -1,0 +1,361 @@
+{
+  "products": [
+    {
+      "id": "13",
+      "name": "Floral Summer Dress",
+      "price": 1299,
+      "category": "dresses",
+      "image": "https://plus.unsplash.com/premium_photo-1661591016888-cc91af06600b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "14",
+      "name": "Elegant Casual Dress",
+      "price": 1499,
+      "category": "dresses",
+      "image": "https://images.unsplash.com/photo-1499939667766-4afceb292d05?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "15",
+      "name": "Party Wear Dress",
+      "price": 1799,
+      "category": "dresses",
+      "image": "https://plus.unsplash.com/premium_photo-1760466051070-bb7ba235fbc9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "16",
+      "name": "Summer Midi Dress",
+      "price": 1199,
+      "category": "dresses",
+      "image": "https://plus.unsplash.com/premium_photo-1744101698258-7d76d8a82992?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "17",
+      "name": "Formal Dress",
+      "price": 1399,
+      "category": "dresses",
+      "image": "https://images.unsplash.com/photo-1716662318500-e25234acc669?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "18",
+      "name": "Classic White Dress",
+      "price": 1599,
+      "category": "dresses",
+      "image": "https://plus.unsplash.com/premium_photo-1661380880759-93a4bb5b68d9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "19",
+      "name": "Blue Casual Shirt",
+      "price": 899,
+      "category": "shirts",
+      "image": "https://images.unsplash.com/photo-1618591552964-837a5a315fb2?q=80&w=1228&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "20",
+      "name": "White Cotton Shirt",
+      "price": 999,
+      "category": "shirts",
+      "image": "https://images.unsplash.com/photo-1603252109612-24fa03d145c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "21",
+      "name": "Checked Shirt",
+      "price": 1099,
+      "category": "shirts",
+      "image": "https://images.unsplash.com/photo-1698857494817-d244cb4231a8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "22",
+      "name": "Black Casual Shirt",
+      "price": 1199,
+      "category": "shirts",
+      "image": "https://images.unsplash.com/photo-1743013176101-cc25e3bba5af?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "23",
+      "name": "Printed Shirt",
+      "price": 999,
+      "category": "shirts",
+      "image": "https://plus.unsplash.com/premium_photo-1687989651138-6f743f961dc2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "24",
+      "name": "Linen Casual Shirt",
+      "price": 1299,
+      "category": "shirts",
+      "image": "https://images.unsplash.com/photo-1660598524065-6116cdc3163e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "25",
+      "name": "Red Sports Sneakers",
+      "price": 1599,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "26",
+      "name": "White Sneakers",
+      "price": 1799,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "27",
+      "name": "Classic Casual Sneakers",
+      "price": 1499,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1620989928625-08536e746255?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "28",
+      "name": "Black Sneakers",
+      "price": 1899,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1641997465126-c73cc4070337?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "29",
+      "name": "Running Sneakers",
+      "price": 1999,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1709258228137-19a8c193be39?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "30",
+      "name": "Street Style Sneakers",
+      "price": 1699,
+      "category": "sneakers",
+      "image": "https://images.unsplash.com/photo-1619466122087-e1ff06cf234b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "31",
+      "name": "Classic Handbag",
+      "price": 1199,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+    },
+    {
+      "id": "32",
+      "name": "Leather Handbag",
+      "price": 1599,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=500"
+    },
+    {
+      "id": "33",
+      "name": "Shoulder Bag",
+      "price": 999,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500"
+    },
+    {
+      "id": "34",
+      "name": "Mini Handbag",
+      "price": 899,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1751107386020-f8f69ae5c16c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "35",
+      "name": "Party Handbag",
+      "price": 1399,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=500"
+    },
+    {
+      "id": "36",
+      "name": "Casual Tote Bag",
+      "price": 1099,
+      "category": "handbags",
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=500"
+    },
+    {
+      "id": "37",
+      "name": "Classic White T-Shirt",
+      "price": 699,
+      "category": "tshirts",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+    },
+    {
+      "id": "38",
+      "name": "Black Cotton T-Shirt",
+      "price": 599,
+      "category": "tshirts",
+      "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=500"
+    },
+    {
+      "id": "39",
+      "name": "Printed T-Shirt",
+      "price": 799,
+      "category": "tshirts",
+      "image": "https://images.unsplash.com/photo-1628010149198-0e4ddb9f2ae7?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "40",
+      "name": "Oversized T-Shirt",
+      "price": 899,
+      "category": "tshirts",
+      "image": "https://plus.unsplash.com/premium_photo-1671656349283-a4144b433f92?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "41",
+      "name": "Casual Blue T-Shirt",
+      "price": 749,
+      "category": "tshirts",
+      "image": "https://plus.unsplash.com/premium_photo-1750686983379-3c0328382f24?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "42",
+      "name": "Round Neck T-Shirt",
+      "price": 649,
+      "category": "tshirts",
+      "image": "https://images.unsplash.com/photo-1571455786673-9d9d6c194f90?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "43",
+      "name": "Classic Black Sunglasses",
+      "price": 499,
+      "category": "sunglasses",
+      "image": "https://images.unsplash.com/photo-1610136649349-0f646f318053?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "44",
+      "name": "Round Sunglasses",
+      "price": 599,
+      "category": "sunglasses",
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "45",
+      "name": "Retro Sunglasses",
+      "price": 699,
+      "category": "sunglasses",
+      "image": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=500"
+    },
+    {
+      "id": "46",
+      "name": "Brown Sunglasses",
+      "price": 549,
+      "category": "sunglasses",
+      "image": "https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "47",
+      "name": "Fashion Sunglasses",
+      "price": 799,
+      "category": "sunglasses",
+      "image": "https://plus.unsplash.com/premium_photo-1693222144292-64a9fb92219b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+      "id": "48",
+      "name": "Aviator Sunglasses",
+      "price": 649,
+      "category": "sunglasses",
+      "image": "https://images.unsplash.com/photo-1733154286760-751f2ac81335?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    }
+  ],
+  "orders": [
+    {
+      "id": "wPzB_n8dJIQ",
+      "name": "Pranav AR",
+      "email": "pranavraj5726@gmail.com",
+      "address": "dhdgsgxjhvxhjvxjhv",
+      "phone": "5845221545",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "id": 13,
+          "name": "Floral Summer Dress",
+          "price": 1299,
+          "category": "dresses",
+          "image": "https://plus.unsplash.com/premium_photo-1661591016888-cc91af06600b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        },
+        {
+          "id": 20,
+          "name": "White Cotton Shirt",
+          "price": 999,
+          "category": "shirts",
+          "image": "https://images.unsplash.com/photo-1603252109612-24fa03d145c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        },
+        {
+          "id": 26,
+          "name": "White Sneakers",
+          "price": 1799,
+          "category": "sneakers",
+          "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        }
+      ],
+      "total": 4097,
+      "date": "01/12/2026"
+    },
+    {
+      "name": "Pranav AR",
+      "email": "pranavraj5726@gmail.com",
+      "address": "jdegcjhdgchgdchg",
+      "phone": "46464644",
+      "payment": "UPI",
+      "items": [
+        {
+          "id": 13,
+          "name": "Floral Summer Dress",
+          "price": 1299,
+          "category": "dresses",
+          "image": "https://plus.unsplash.com/premium_photo-1661591016888-cc91af06600b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        },
+        {
+          "id": 38,
+          "name": "Black Cotton T-Shirt",
+          "price": 599,
+          "category": "tshirts",
+          "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=500",
+          "quantity": 1
+        }
+      ],
+      "total": 1898,
+      "id": "yF9L7-FmU0w",
+      "date": "01/12/2026"
+    }
+  ],
+  "collections": [
+    {
+      "id": "1",
+      "name": "Women's Casual Dress",
+      "image": "https://plus.unsplash.com/premium_photo-1661494089167-47128ee0038c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "category": "dresses"
+    },
+    {
+      "id": "2",
+      "name": "Men's Casual Shirt",
+      "image": "https://plus.unsplash.com/premium_photo-1725075088969-73798c9b422c?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "category": "shirts"
+    },
+    {
+      "id": "3",
+      "name": "Classic Sneakers",
+      "image": "https://images.unsplash.com/photo-1588099768550-4014589e03e0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "category": "sneakers"
+    },
+    {
+      "id": "4",
+      "name": "Women's Handbag",
+      "image": "https://media.istockphoto.com/id/1271796113/photo/women-is-holding-handbag-near-luxury-car.webp?a=1&b=1&s=612x612&w=0&k=20&c=x8oxK-1ByIUdks4SIndcB49L7JXIHgwsenGpEt7B1tk=",
+      "category": "handbags"
+    },
+    {
+      "id": "5",
+      "name": "Men's T-Shirt",
+      "image": "https://plus.unsplash.com/premium_photo-1673125287363-b4e837f1215f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "category": "tshirts"
+    },
+    {
+      "id": "6",
+      "name": "Sunglasses",
+      "image": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "category": "sunglasses"
+    }
+  ]
+ 
+}

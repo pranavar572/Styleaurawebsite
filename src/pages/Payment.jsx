@@ -15,7 +15,7 @@ function Payment() {
 
   const orderDetails = location.state;
 
-  const handlePayment = (e) => {
+  const handlePayment = async (e) => {
     e.preventDefault();
 
     if (!orderDetails || !orderDetails.items) {
@@ -31,15 +31,34 @@ function Payment() {
       payment: method === 'upi' ? 'UPI' : 'Card'
     };
 
-    dispatch(placeOrder(order));
+    try {
 
-    orderDetails.items.forEach((item) => {
-      dispatch(removeFromCart(item.id));
-    });
+      const response = await fetch('http://localhost:3000/orders', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(order)
+      });
 
-    alert('Payment successful!');
+      if (!response.ok) {
+        throw new Error('Failed to save order');
+      }
 
-    navigate('/orders');
+      dispatch(placeOrder(order));
+
+      orderDetails.items.forEach((item) => {
+        dispatch(removeFromCart(item.id));
+      });
+
+      alert('Payment successful!');
+
+      navigate('/orders');
+
+    } catch (error) {
+      console.log(error);
+      alert('Something went wrong. Please try again.');
+    }
   };
 
   return (

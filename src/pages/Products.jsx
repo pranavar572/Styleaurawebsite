@@ -1,46 +1,27 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 function Products() {
 
-  const products = [
-    {
-      id: 1,
-      name: "Women's Casual Dress",
-      price: 1299,
-      image: "https://plus.unsplash.com/premium_photo-1661494089167-47128ee0038c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-    },
-    {
-      id: 2,
-      name: "Men's Casual Shirt",
-      price: 899,
-      image: "https://plus.unsplash.com/premium_photo-1725075088969-73798c9b422c?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-    },
-    {
-      id: 3,
-      name: "Classic Sneakers",
-      price: 1599,
-      image: "https://images.unsplash.com/photo-1588099768550-4014589e03e0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-    },
-    {
-      id: 4,
-      name: "Women's Handbag",
-      price: 1199,
-      image: "https://media.istockphoto.com/id/1271796113/photo/women-is-holding-handbag-near-luxury-car.webp?a=1&b=1&s=612x612&w=0&k=20&c=x8oxK-1ByIUdks4SIndcB49L7JXIHgwsenGpEt7B1tk="
-    },
-    {
-      id: 5,
-      name: "Men's T-Shirt",
-      price: 699,
-      image: "https://plus.unsplash.com/premium_photo-1673125287363-b4e837f1215f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-    },
-    {
-      id: 6,
-      name: "Sunglasses",
-      price: 499,
-      image: "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-    }
-  ];
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch('http://localhost:3000/collections')
+      .then(response => response.json())
+      .then(data => {
+        setProducts(data);
+        setLoading(false);
+      })
+      .catch(error => {
+        console.log(error);
+        setLoading(false);
+      });
+  }, []);
+
+  if (loading) {
+    return <h3 className="text-center py-5">Loading products...</h3>;
+  }
 
   return (
     <div className="container py-5">
@@ -69,21 +50,12 @@ function Products() {
 
               <div className="card-body text-center">
 
-                
-
                 <h5 className="fw-semibold">
                   {product.name}
                 </h5>
 
                 <Link
-                  to={
-                    product.id === 1 ? "/category/dresses" :
-                    product.id === 2 ? "/category/shirts" :
-                    product.id === 3 ? "/category/sneakers" :
-                    product.id === 4 ? "/category/handbags" :
-                    product.id === 5 ? "/category/tshirts" :
-                    "/category/sunglasses"
-                  }
+                  to={`/category/${product.category}`}
                   className="btn btn-outline-dark w-100"
                 >
                   View Collection

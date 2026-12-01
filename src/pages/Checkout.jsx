@@ -21,7 +21,7 @@ function Checkout() {
     return sum + item.price * item.quantity;
   }, 0);
 
-  const handleOrder = (e) => {
+  const handleOrder = async (e) => {
     e.preventDefault();
 
     if (cartItems.length === 0) {
@@ -60,15 +60,34 @@ function Checkout() {
       date: new Date().toLocaleDateString()
     };
 
-    dispatch(placeOrder(order));
+    try {
 
-    cartItems.forEach(item => {
-      dispatch(removeFromCart(item.id));
-    });
+      const response = await fetch('http://localhost:3000/orders', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(order)
+      });
 
-    alert('Order placed successfully!');
+      if (!response.ok) {
+        throw new Error('Failed to save order');
+      }
 
-    navigate('/orders');
+      dispatch(placeOrder(order));
+
+      cartItems.forEach(item => {
+        dispatch(removeFromCart(item.id));
+      });
+
+      alert('Order placed successfully!');
+
+      navigate('/orders');
+
+    } catch (error) {
+      console.log(error);
+      alert('Something went wrong. Please try again.');
+    }
   };
 
   return (
